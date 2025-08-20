@@ -17,3 +17,7 @@ py generate_numpad_keys_pdf_v0.py
 pip install fpdf2
 py .\generate_numpad_keys_pdf_v0.py
 ```
+```bash
+pip install fpdf2
+py generate_numpad_keys_pdf_v0.py
+```
